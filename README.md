@@ -1,0 +1,69 @@
+# MD-102 – Laboratoire Microsoft Intune (Endpoint Administrator)
+
+Préparation de la certification **Microsoft 365 Certified: Endpoint Administrator Associate (MD-102)** par la pratique : gestion des postes Windows et des appareils mobiles avec **Microsoft Intune** et **Microsoft Entra ID**.
+
+- **Auteur :** AYIH Uriel Nathan – Montréal
+- **Début :** 12 décembre 2026
+- **Examen visé :** mi-février 2027 (en français)
+- **Statut :** 🟡 en cours
+
+## Objectif
+
+Apprendre à gérer un parc d'appareils comme en entreprise : inscription des appareils, conformité, accès conditionnel, Autopilot, déploiement d'applications, sécurité et mises à jour, le tout dans un tenant de test.
+
+## Lien avec mon laboratoire Active Directory
+
+Ce dépôt prolonge mon [laboratoire Active Directory](https://github.com/TON-COMPTE/TON-DEPOT-AD) (domaine `lab.local`, GPO, WSUS, PowerShell, synchronisation Entra ID). Le but est de passer de la gestion locale à la gestion dans le cloud :
+
+| Local (labo AD) | Cloud (Intune / Entra ID) |
+|---|---|
+| GPO | Profils de configuration, Group Policy analytics |
+| WSUS | Anneaux de mise à jour, Windows Autopatch |
+| Unités d'organisation et groupes AD | Groupes Entra dynamiques, filtres |
+| Jonction au domaine | Jonction Entra / jonction hybride |
+| BitLocker et LAPS par GPO | Endpoint security, Windows LAPS |
+
+## Environnement
+
+- Tenant Microsoft Intune en version d'essai (sans données réelles)
+- VMware Workstation Pro, VM Windows 11 Entreprise (évaluation)
+- Microsoft Graph PowerShell
+
+## Programme de l'examen (version du 27 octobre 2026)
+
+| Domaine | Poids | Avancement |
+|---|---|---|
+| 1. Préparer l'infrastructure pour les appareils | 20–25 % | 🟡 en cours |
+| 2. Gérer et maintenir les appareils | 25–30 % | ⚪ à venir |
+| 3. Protéger les appareils | 15–20 % | ⚪ à venir |
+| 4. Gérer et sécuriser les applications | 15–20 % | ⚪ à venir |
+| 5. Automatisation, surveillance et rapports | 10–15 % | ⚪ à venir |
+
+## Structure du dépôt
+
+```
+md102-intune-lab/
+├── README.md        ← ce fichier
+├── journal/         ← un fichier par séance (jour-01.md, jour-02.md…)
+├── scripts/         ← scripts PowerShell / Microsoft Graph
+├── gpo-export/      ← GPO exportées du labo AD (Group Policy analytics)
+└── captures/        ← captures d'écran (sans données sensibles)
+```
+
+## Journal
+
+| Jour | Date | Sujet |
+|---|---|---|
+| [01](journal/jour-01.md) | 2026-12-12 | Stratégies de gestion, Entra ID pour les appareils, identité et authentification des appareils |
+
+## Ressources
+
+- [Guide d'étude officiel MD-102](https://learn.microsoft.com/credentials/certifications/resources/study-guides/md-102)
+- [Cours MD-102T00-A : Manage and secure Microsoft 365 endpoints by using Intune](https://learn.microsoft.com/training/courses/md-102t00)
+- [Page de la certification et de l'examen MD-102](https://learn.microsoft.com/credentials/certifications/modern-desktop/)
+- [Documentation Microsoft Intune](https://learn.microsoft.com/intune/)
+
+## Certifications
+
+- ✅ Microsoft Azure Fundamentals (AZ-900) – décembre 2026
+- 🟡 Microsoft 365 Endpoint Administrator (MD-102) – en préparation
