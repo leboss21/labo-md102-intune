@@ -56,6 +56,7 @@ md102-intune-lab/
 |---|---|---|
 | [01](journal/jour-01.md) | 2026-12-12 | Stratégies de gestion, Entra ID pour les appareils, identité et authentification des appareils |
 | [02](journal/jour-02.md) | 2026-12-13 | Inscription des appareils dans Intune, Windows Autopilot |
+| [03](journal/jour-03.md) | 2026-12-15 | Quiz du parcours A, profils de configuration et conformité (B1) |
 
 ## Ressources
 
