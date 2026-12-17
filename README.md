@@ -58,6 +58,7 @@ md102-intune-lab/
 | [02](journal/jour-02.md) | 2026-12-13 | Inscription des appareils dans Intune, Windows Autopilot |
 | [03](journal/jour-03.md) | 2026-12-15 | Quiz du parcours A, profils de configuration et conformité (B1) |
 | [04](journal/jour-04.md) | 2026-12-16 | Surveillance des appareils (B2), première correction automatique PowerShell |
+| [05](journal/jour-05.md) | 2026-12-17 | Mises à jour et cycle de vie Windows (B3) |
 
 ## Ressources
 
