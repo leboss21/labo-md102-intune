@@ -33,8 +33,8 @@ Ce dépôt prolonge mon [laboratoire Active Directory](https://github.com/TON-CO
 
 | Domaine | Poids | Avancement |
 |---|---|---|
-| 1. Préparer l'infrastructure pour les appareils | 20–25 % | 🟡 en cours |
-| 2. Gérer et maintenir les appareils | 25–30 % | ⚪ à venir |
+| 1. Préparer l'infrastructure pour les appareils | 20–25 % | 🟡 théorie terminée, pratique à venir |
+| 2. Gérer et maintenir les appareils | 25–30 % | 🟡 théorie terminée, pratique à venir |
 | 3. Protéger les appareils | 15–20 % | ⚪ à venir |
 | 4. Gérer et sécuriser les applications | 15–20 % | ⚪ à venir |
 | 5. Automatisation, surveillance et rapports | 10–15 % | ⚪ à venir |
@@ -59,6 +59,7 @@ md102-intune-lab/
 | [03](journal/jour-03.md) | 2026-12-15 | Quiz du parcours A, profils de configuration et conformité (B1) |
 | [04](journal/jour-04.md) | 2026-12-16 | Surveillance des appareils (B2), première correction automatique PowerShell |
 | [05](journal/jour-05.md) | 2026-12-17 | Mises à jour et cycle de vie Windows (B3) |
+| [06](journal/jour-06.md) | 2026-12-18 | Dépannage des appareils et des stratégies (B4), bilan du parcours B |
 
 ## Ressources
 
