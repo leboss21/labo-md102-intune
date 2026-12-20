@@ -27,7 +27,7 @@ Ce dépôt prolonge mon [laboratoire Active Directory](https://github.com/TON-CO
 
 - Tenant Microsoft Intune en version d'essai (sans données réelles)
 - VMware Workstation Pro, VM `LAB-W11-01` : Windows 11 Entreprise (évaluation), TPM virtuel, Secure Boot, réseau NAT
-- Microsoft Graph PowerShell
+- Microsoft Graph PowerShell 2.42.0 (modules ciblés, sur le poste d'administration)
 
 ## Programme de l'examen (version du 27 octobre 2026)
 
@@ -61,6 +61,7 @@ md102-intune-lab/
 | [05](journal/jour-05.md) | 2026-12-17 | Mises à jour et cycle de vie Windows (B3) |
 | [06](journal/jour-06.md) | 2026-12-18 | Dépannage des appareils et des stratégies (B4), bilan du parcours B |
 | [07](journal/jour-07.md) | 2026-12-19 | Création de la VM Windows 11 (TPM, Secure Boot), dépannage DHCP VMware |
+| [08](journal/jour-08.md) | 2026-12-20 | Microsoft Graph PowerShell, révision des parcours A et B |
 
 ## Ressources
 
