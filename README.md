@@ -63,6 +63,7 @@ md102-intune-lab/
 | [07](journal/jour-07.md) | 2026-12-19 | Création de la VM Windows 11 (TPM, Secure Boot), dépannage DHCP VMware |
 | [08](journal/jour-08.md) | 2026-12-20 | Microsoft Graph PowerShell, révision des parcours A et B |
 | [09](journal/jour-09.md) | 2026-12-21 | Tenant d'essai, licences Entra ID P2, jonction Entra et inscription Intune de la VM |
+| [10](journal/jour-10.md) | 2026-12-22 | Groupe dynamique, restrictions d'inscription, Windows LAPS |
 
 ## Ressources
 
