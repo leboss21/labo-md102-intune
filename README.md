@@ -65,6 +65,7 @@ md102-intune-lab/
 | [09](journal/jour-09.md) | 2026-12-21 | Tenant d'essai, licences Entra ID P2, jonction Entra et inscription Intune de la VM |
 | [10](journal/jour-10.md) | 2026-12-22 | Groupe dynamique, restrictions d'inscription, Windows LAPS |
 | [11](journal/jour-11.md) | 2026-12-23 | Premier profil de configuration et stratégie de conformité, dépannage des attributions |
+| [12](journal/jour-12.md) | 2026-12-24 | Compte local et compte Entra, BitLocker, anneaux de mise à jour, script Spooler déployé |
 
 ## Ressources
 
