@@ -25,7 +25,7 @@ Ce dépôt prolonge mon [laboratoire Active Directory](https://github.com/TON-CO
 
 ## Environnement
 
-- Tenant Microsoft Intune en version d'essai + essai Microsoft Entra ID P2 (sans données réelles)
+- Tenant d'essai : Microsoft Intune + Microsoft Entra ID P2 + Microsoft 365 E5 (sans données réelles)
 - VMware Workstation Pro, VM `LAB-W11-01` : Windows 11 Entreprise (évaluation), TPM virtuel, Secure Boot, réseau NAT
 - Microsoft Graph PowerShell 2.42.0 (modules ciblés, sur le poste d'administration)
 
@@ -66,6 +66,7 @@ md102-intune-lab/
 | [10](journal/jour-10.md) | 2026-12-22 | Groupe dynamique, restrictions d'inscription, Windows LAPS |
 | [11](journal/jour-11.md) | 2026-12-23 | Premier profil de configuration et stratégie de conformité, dépannage des attributions |
 | [12](journal/jour-12.md) | 2026-12-24 | Compte local et compte Entra, BitLocker, anneaux de mise à jour, script Spooler déployé |
+| [13](journal/jour-13.md) | 2026-12-25 | Essai Microsoft 365 E5, déploiement d'applications (C1), Portail d'entreprise |
 
 ## Ressources
 
