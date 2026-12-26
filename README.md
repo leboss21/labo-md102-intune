@@ -67,6 +67,7 @@ md102-intune-lab/
 | [11](journal/jour-11.md) | 2026-12-23 | Premier profil de configuration et stratégie de conformité, dépannage des attributions |
 | [12](journal/jour-12.md) | 2026-12-24 | Compte local et compte Entra, BitLocker, anneaux de mise à jour, script Spooler déployé |
 | [13](journal/jour-13.md) | 2026-12-25 | Essai Microsoft 365 E5, déploiement d'applications (C1), Portail d'entreprise |
+| [14](journal/jour-14.md) | 2026-12-26 | Application Win32 (7-Zip, .intunewin), remédiation Spooler détection + correction |
 
 ## Ressources
 
