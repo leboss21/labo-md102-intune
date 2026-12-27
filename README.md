@@ -68,6 +68,7 @@ md102-intune-lab/
 | [12](journal/jour-12.md) | 2026-12-24 | Compte local et compte Entra, BitLocker, anneaux de mise à jour, script Spooler déployé |
 | [13](journal/jour-13.md) | 2026-12-25 | Essai Microsoft 365 E5, déploiement d'applications (C1), Portail d'entreprise |
 | [14](journal/jour-14.md) | 2026-12-26 | Application Win32 (7-Zip, .intunewin), remédiation Spooler détection + correction |
+| [15](journal/jour-15.md) | 2026-12-27 | Protection des applications (MAM) sur un téléphone Android personnel non inscrit |
 
 ## Ressources
 
