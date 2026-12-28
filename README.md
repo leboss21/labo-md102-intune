@@ -69,6 +69,7 @@ md102-intune-lab/
 | [13](journal/jour-13.md) | 2026-12-25 | Essai Microsoft 365 E5, déploiement d'applications (C1), Portail d'entreprise |
 | [14](journal/jour-14.md) | 2026-12-26 | Application Win32 (7-Zip, .intunewin), remédiation Spooler détection + correction |
 | [15](journal/jour-15.md) | 2026-12-27 | Protection des applications (MAM) sur un téléphone Android personnel non inscrit |
+| [16](journal/jour-16.md) | 2026-12-28 | Filtre d'attribution, configuration d'Outlook mobile, cycle de vie des applications (C3) |
 
 ## Ressources
 
