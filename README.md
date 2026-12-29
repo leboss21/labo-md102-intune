@@ -70,6 +70,7 @@ md102-intune-lab/
 | [14](journal/jour-14.md) | 2026-12-26 | Application Win32 (7-Zip, .intunewin), remédiation Spooler détection + correction |
 | [15](journal/jour-15.md) | 2026-12-27 | Protection des applications (MAM) sur un téléphone Android personnel non inscrit |
 | [16](journal/jour-16.md) | 2026-12-28 | Filtre d'attribution, configuration d'Outlook mobile, cycle de vie des applications (C3) |
+| [17](journal/jour-17.md) | 2026-12-29 | Panne de détection 0x87D1041C lue dans AppWorkload.log, Endpoint Analytics (C4) |
 
 ## Ressources
 
