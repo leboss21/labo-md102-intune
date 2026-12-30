@@ -36,7 +36,7 @@ Ce dépôt prolonge mon [laboratoire Active Directory](https://github.com/TON-CO
 | 1. Préparer l'infrastructure pour les appareils | 20–25 % | 🟡 théorie terminée, pratique à venir |
 | 2. Gérer et maintenir les appareils | 25–30 % | 🟡 théorie terminée, pratique à venir |
 | 3. Protéger les appareils | 15–20 % | ⚪ à venir |
-| 4. Gérer et sécuriser les applications | 15–20 % | ⚪ à venir |
+| 4. Gérer et sécuriser les applications | 15–20 % | 🟢 théorie et pratique terminées |
 | 5. Automatisation, surveillance et rapports | 10–15 % | ⚪ à venir |
 
 ## Structure du dépôt
@@ -71,6 +71,7 @@ md102-intune-lab/
 | [15](journal/jour-15.md) | 2026-12-27 | Protection des applications (MAM) sur un téléphone Android personnel non inscrit |
 | [16](journal/jour-16.md) | 2026-12-28 | Filtre d'attribution, configuration d'Outlook mobile, cycle de vie des applications (C3) |
 | [17](journal/jour-17.md) | 2026-12-29 | Panne de détection 0x87D1041C lue dans AppWorkload.log, Endpoint Analytics (C4) |
+| [18](journal/jour-18.md) | 2026-12-30 | Catalogue d'applications d'entreprise (Notepad++), bilan du parcours C |
 
 ## Ressources
 
