@@ -73,6 +73,7 @@ md102-intune-lab/
 | [17](journal/jour-17.md) | 2026-12-29 | Panne de détection 0x87D1041C lue dans AppWorkload.log, Endpoint Analytics (C4) |
 | [18](journal/jour-18.md) | 2026-12-30 | Catalogue d'applications d'entreprise (Notepad++), bilan du parcours C |
 | [19](journal/jour-19.md) | 2026-12-31 | Intégration de la VM à Microsoft Defender for Endpoint (EDR) |
+| [20](journal/jour-20.md) | 2027-01-01 | Stratégie BitLocker Intune (XTS-AES 256, chiffrement silencieux), rotation de la clé de récupération |
 
 ## Ressources
 
