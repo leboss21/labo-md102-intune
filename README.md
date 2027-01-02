@@ -74,6 +74,7 @@ md102-intune-lab/
 | [18](journal/jour-18.md) | 2026-12-30 | Catalogue d'applications d'entreprise (Notepad++), bilan du parcours C |
 | [19](journal/jour-19.md) | 2026-12-31 | Intégration de la VM à Microsoft Defender for Endpoint (EDR) |
 | [20](journal/jour-20.md) | 2027-01-01 | Stratégie BitLocker Intune (XTS-AES 256, chiffrement silencieux), rotation de la clé de récupération |
+| [21](journal/jour-21.md) | 2027-01-02 | Règles ASR, test de détection Defender, risque de l'appareil (Zero Trust) |
 
 ## Ressources
 
